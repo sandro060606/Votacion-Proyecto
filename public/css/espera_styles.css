@@ -1,0 +1,186 @@
+/* -------------------------------------------------------------------------- */
+/* ESTILOS BASE Y ESTRUCTURA (COMÚN)                                          */
+/* -------------------------------------------------------------------------- */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Barra de Navegación */
+.navbar {
+    background-color: #343a40; /* Gris Oscuro */
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.navbar .title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Contenedor Principal */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px 40px; /* Más padding horizontal */
+    background-color: white;
+    border-radius: 15px; /* Bordes más redondeados */
+    /* Sombra más elegante y suave */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); 
+    flex: 1; 
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); 
+}
+
+/* Títulos y Párrafos */
+h1 {
+    font-size: 36px; /* Más grande */
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 900; /* Extra bold */
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: 700;
+    border-left: 4px solid; /* Separador lateral, el color se define por rol */
+    padding-left: 10px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Botones y Grupo */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Espacio reducido */
+    margin-top: 40px;
+}
+
+.btn {
+    padding: 15px 35px; /* Más padding */
+    font-size: 19px;
+    border: none;
+    border-radius: 50px; /* Bordes totalmente redondeados (píldora) */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block; /* Para que funcione la transición de sombra */
+}
+
+.btn:hover {
+    transform: translateY(-3px); /* Efecto de elevación */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Sombra al pasar el ratón */
+}
+
+/* Footer */
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 15px 0; /* Más padding */
+    text-align: center;
+    margin-top: auto;
+    font-size: 15px;
+}
+
+footer img {
+    height: 35px; /* <--- AQUI LO AJUSTAMOS A UN TAMAÑO MÁS RAZONABLE */
+    vertical-align: middle;
+    margin-right: 10px;
+    opacity: 0.8; /* Le bajamos un poco la opacidad para que se integre mejor */
+}
+
+footer div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* ESTILOS ESPECÍFICOS POR ROL (COLORES)                                      */
+/* -------------------------------------------------------------------------- */
+
+/* ESTUDIANTE (Sala de Espera) */
+.student-page-body {
+    background-color: #e0f7fa; /* Fondo azul claro/cian */
+}
+
+.student-title {
+    color: #007bff; /* Azul primario */
+}
+
+.student-page-body h2 {
+    border-left-color: #00bcd4; /* Borde cian para secciones */
+}
+
+.btn-votar-student {
+    background-color: #28a745; /* Verde Votar */
+    color: white;
+    box-shadow: 0 4px 10px rgba(40, 167, 69, 0.4);
+}
+
+.btn-votar-student:hover {
+    background-color: #218838;
+}
+
+
+/* PROFESOR (Panel de Información) */
+.professor-page-body {
+    background-color: #e3f2fd; /* Fondo azul muy pálido */
+}
+
+.professor-title {
+    color: #1a237e; /* Azul oscuro y serio */
+}
+
+.professor-page-body h2 {
+    border-left-color: #5c6bc0; /* Borde azul-grisáceo para secciones */
+}
+
+.btn-resultados-professor {
+    background-color: #17a2b8; /* Cian/Turquesa Resultados */
+    color: white;
+    box-shadow: 0 4px 10px rgba(23, 162, 184, 0.4);
+}
+
+.btn-resultados-professor:hover {
+    background-color: #117a8b;
+}
+
+.professor-navbar-link {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.professor-navbar-link:hover {
+    background-color: #495057;
+}

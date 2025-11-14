@@ -1,0 +1,238 @@
+/* -------------------------------------------------------------------------- */
+/* IMPORTACIONES Y BASE                                                       */
+/* -------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap');
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f0f4f8;
+    /* Fondo gris claro suave */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* -------------------------------------------------------------------------- */
+/* ESTRUCTURA Y ENCABEZADO                                                    */
+/* -------------------------------------------------------------------------- */
+
+.navbar {
+    background: #343a40;
+    /* Gris oscuro para el encabezado */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar img {
+    height: 45px;
+    margin-right: 15px;
+}
+
+.navbar strong {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.container {
+    max-width: 1200px;
+    /* Aumentado para mejor visualización de gráficos */
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    flex: 1;
+}
+
+.container > .text-center {
+    display: flex;
+    justify-content: center; /* Esto es lo que centra horizontalmente */
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+h1,
+h2 {
+    text-align: center;
+    color: #004d99;
+    /* Azul más oscuro e institucional */
+    margin-bottom: 30px;
+    font-weight: 900;
+}
+
+/* Separador de secciones con línea */
+.section-separator {
+    margin-top: 50px;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+/* -------------------------------------------------------------------------- */
+/* ESTILOS DE TABLA (Mejorados)                                               */
+/* -------------------------------------------------------------------------- */
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    font-size: 1rem;
+    overflow: hidden;
+    /* Para que border-radius funcione */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+thead tr {
+    background: #007bff;
+    /* Azul Primario */
+    color: white;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    border: none;
+}
+
+tbody tr {
+    transition: background-color 0.3s;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+    /* Color para filas pares */
+}
+
+tbody tr:hover {
+    background-color: #e9ecef;
+    /* Resaltado al pasar el ratón */
+}
+
+/* Estilo para las celdas de Porcentaje para destacarlas */
+td:last-child {
+    font-weight: 700;
+    color: #28a745;
+    /* Verde para destacar los porcentajes */
+}
+
+/* -------------------------------------------------------------------------- */
+/* GRÁFICOS Y CONTENEDORES                                                    */
+/* -------------------------------------------------------------------------- */
+
+#chart-container,
+#chart-by-grade-container {
+    padding: 20px;
+    background: #fdfdfd;
+    border-radius: 10px;
+    margin: 30px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+#chart-container {
+    max-width: 800px;
+    height: 350px;
+}
+
+#chart-by-grade-container {
+    max-width: 1000px;
+    height: 450px;
+}
+
+#resultadosChart,
+#chart-by-grade {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+
+/* -------------------------------------------------------------------------- */
+/* BOTONES DE ACCIÓN                                                          */
+/* -------------------------------------------------------------------------- */
+
+.btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 50px;
+    font-weight: 700;
+    margin: 0 8px;
+    /* Reducido a 8px para que estén más juntos */
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* -------------------------------------------------------------------------- */
+/* PIE DE PÁGINA                                                              */
+/* -------------------------------------------------------------------------- */
+
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: auto;
+}
+
+footer img {
+    height: 35px;
+    vertical-align: middle;
+    margin-right: 10px;
+    opacity: 0.85;
+}
+
+footer div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Media Query para móvil */
+@media (max-width: 768px) {
+    .container {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+}

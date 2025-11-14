@@ -1,0 +1,91 @@
+/* -------------------------------------------------------------------------- */
+/* ESTILOS BASE COMUNES A AMBOS DASHBOARDS                                    */
+/* -------------------------------------------------------------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    /* Usamos una fuente más moderna como 'Inter' (aunque dependerá de la instalación del usuario) */
+    font-family: Inter, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: background-color 0.5s ease;
+    padding: 20px;
+}
+
+.alert {
+    background-color: #ffffff;
+    border: 1px solid;
+    /* El color del borde será definido por las clases de usuario */
+    padding: 40px 50px;
+    /* Mayor padding */
+    border-radius: 12px;
+    /* Esquinas ligeramente más suaves */
+    /* Sombra más elegante y definida */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    font-size: 20px;
+    line-height: 1.5;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.alert:hover {
+    transform: translateY(-3px) scale(1.01);
+    /* Efecto de elevación sutil */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.emoji {
+    font-size: 48px;
+    margin-bottom: 15px;
+    display: block;
+    /* Asegura que el emoji esté en su propia línea */
+}
+
+.message-text {
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.redirect-text {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+/* -------------------------------------------------------------------------- */
+/* ESTILOS ESPECÍFICOS POR USUARIO                                            */
+/* -------------------------------------------------------------------------- */
+
+/* Estilos para el Estudiante (Ambiente de Éxito y Energía) */
+.student-body {
+    /* Fondo vibrante y moderno */
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+}
+
+.student-alert {
+    color: #007b8a;
+    /* Color de texto del estudiante */
+    border-color: #00bcd4;
+    /* Color de borde llamativo */
+    border-left: 10px solid #00bcd4;
+    /* Barra lateral para énfasis */
+}
+
+/* Estilos para el Profesor (Ambiente de Autoridad y Calma) */
+.professor-body {
+    /* Fondo más profesional y calmado */
+    background: linear-gradient(135deg, #f0f8ff 0%, #e3f2fd 100%);
+}
+
+.professor-alert {
+    color: #1a237e;
+    /* Color de texto azul oscuro y serio */
+    border-color: #5c6bc0;
+    /* Borde gris azulado */
+    border-left: 10px solid #5c6bc0;
+    /* Barra lateral para énfasis */
+}

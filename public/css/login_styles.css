@@ -1,0 +1,225 @@
+/* -------------------------------------------------------------------------- */
+/* ESTILOS BASE Y ESTRUCTURA (COMÚN)                                          */
+/* -------------------------------------------------------------------------- */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navbar (para el Login de Estudiante) */
+.navbar {
+    background-color: #343a40;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.navbar .title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Footer (para el Login de Estudiante) */
+.app-footer {
+    background-color: #343a40;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: auto;
+    font-size: 15px;
+}
+
+.app-footer img {
+    height: 35px; /* Ajuste para que se vea bien */
+    vertical-align: middle;
+    margin-right: 10px;
+    opacity: 0.8;
+}
+
+.app-footer div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Alertas */
+.alert {
+    padding: 10px;
+    border-radius: 8px; /* Ligeramente más redondeado */
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    border: 1px solid transparent;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border-color: #c3e6cb;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+/* -------------------------------------------------------------------------- */
+/* ESTILOS ESPECÍFICOS POR ROL (COLORES Y DISEÑO)                             */
+/* -------------------------------------------------------------------------- */
+
+/* Estudiante - Login por DNI (Estilo Centrado con Navbar) */
+.student-login-body {
+    background-color: #e0f7fa; /* Fondo azul claro/cian */
+}
+
+.student-login-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+}
+
+.student-login-card { /* Usaremos este para centrar el formulario */
+    max-width: 400px;
+    width: 100%;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.student-login-card h1 {
+    color: #007bff;
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.student-login-card label {
+    font-size: 20px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.student-login-card input[type="text"] {
+    width: 90%;
+    height: 55px;
+    font-size: 24px;
+    padding: 10px;
+    border: 2px solid #00bcd4; /* Borde cian */
+    border-radius: 10px;
+    text-align: center;
+}
+
+.student-login-note {
+    margin-top: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+.btn-student-submit {
+    background-color: #007bff;
+    color: white;
+    font-size: 19px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px; /* Botón píldora */
+    cursor: pointer;
+    margin-top: 25px;
+    transition: all 0.3s;
+    font-weight: 700;
+}
+
+.btn-student-submit:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.3);
+}
+
+/* Profesor - Login por Usuario y Contraseña (Estilo Centrado Total) */
+.professor-login-body {
+    background-color: #e3f2fd; /* Fondo azul pálido */
+    justify-content: center;
+    align-items: center;
+}
+
+.professor-login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(26, 35, 126, 0.2); /* Sombra con toque azul oscuro */
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+.professor-login-card h1 {
+    color: #1a237e; /* Azul oscuro */
+    margin-bottom: 25px;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.professor-login-card .form-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.professor-login-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: #444;
+}
+
+.professor-login-card input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #c5cae9; /* Borde más sutil */
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.professor-login-card input:focus {
+    border-color: #5c6bc0; /* Borde azul al enfocar */
+    outline: none;
+}
+
+.btn-professor-submit {
+    background-color: #5c6bc0; /* Azul-grisáceo de profesor */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 19px;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-weight: 700;
+}
+
+.btn-professor-submit:hover {
+    background-color: #3949ab;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(92, 107, 192, 0.4);
+}
